@@ -1,8 +1,10 @@
 # BinDiv
 
-Generate STL files for 3D-printable [AkroBin](https://www.akro-mils.com/Products/Types/Plastic-Storage-Bins/AkroBins) dividers.
+Generate STL files for 3D-printable AkroBin dividers.
 
 **[bindiv.neato.fun](https://bindiv.neato.fun)**
+
+Built by [@Shpigford](https://x.com/Shpigford)
 
 ## What it does
 
